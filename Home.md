@@ -1,5 +1,5 @@
 # FileNet Salesforce Integration in ROKS environment
-To integrate FileNet and Salesforce we use a tool called IBM FileNet Content Manager Connector for Salesforce. It is available in the Salesforce market place. In Order for your configuration to be successful you need to make a few modifications in the Nginx pod, GraphQL pod.
+To integrate FileNet and Salesforce we use a tool called IBM FileNet Content Manager Connector for Salesforce. It is available in the Salesforce Marketplace. In Order for your configuration to be successful you need to make a few modifications in the Nginx pod, GraphQL pod.
 
 * Go to workloads --> pods --> Search for ibm-nginx(click the one that does not contain tester)
 NB: make sure CP4BA is the selected project
@@ -15,6 +15,8 @@ NB: make sure CP4BA is the selected project
 `vi configDropins/overrides/cors.xml`
 * Download and copy the cors.xml
 * Add your Salesforce URL in allowedOrigins e.g. allowedOrigins=example.sandbox.lightning.force.com
+
+For the rest of the configuration follow the provided documentation.
 
 
 
