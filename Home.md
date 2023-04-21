@@ -9,10 +9,13 @@ NB: make sure CP4BA is the selected project
 * Download cp4ba-graphql-zen-extension.conf file and copy the content to your ibm-nginx cp4ba-graphql-zen-extension.conf
 * Delete both ibm-nginx pods(not ibm-nginx test pod)
 
-CORS
+**CORS**
 * Search for cp4ba-graphql pod
 * Create a cors.xml in the following directory configDropins/overrides
 `vi configDropins/overrides/cors.xml`
+* Download and copy the cors.xml
+* Add your Salesforce URL in allowedOrigins e.g. allowedOrigins=example.sandbox.lightning.force.com
+
 
 
 
