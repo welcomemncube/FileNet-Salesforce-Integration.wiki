@@ -5,7 +5,6 @@ To integrate FileNet and Salesforce we use a tool called IBM FileNet Content Man
 NB: make sure CP4BA is the selected project
 * Go to terminal tab
 * modify the cp4ba-graphql-zen-extension.conf
-
 `vi /user-home/_global_/nginx-conf.d/cp4ba-graphql-zen-extension.conf`
 * Download cp4ba-graphql-zen-extension.conf file and copy the content to your ibm-nginx cp4ba-graphql-zen-extension.conf
 * Delete both ibm-nginx pods(not ibm-nginx test pod)
@@ -15,7 +14,7 @@ NB: make sure CP4BA is the selected project
 CORS
 * Search for cp4ba-graphql pod
 * Create a cors.xml in the following directory configDropins/overrides
-* `vi configDropins/overrides/cors.xml`
+`vi configDropins/overrides/cors.xml`
 
 
 
