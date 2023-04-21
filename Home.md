@@ -12,7 +12,10 @@ NB: make sure CP4BA is the selected project
 ***
 
 CORS
-* Search for 
+* Search for cp4ba-graphql pod
+* Create a cors.xml in the following directory configDropins/overrides
+* vi configDropins/overrides/cors.xml
+
 
 
 
